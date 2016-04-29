@@ -4,8 +4,6 @@ In the following you will learn how to setup the BungeeBan plugin.
 
 Navigate to the `plugins/` folder of your server. Open the `config.yml` file with a text editor such as Notepad++. The `config.yml` file contains all important settings.
 
-If something is wrong with your config.yml, you can always delete it and generate a new one. The default config.yml can be found here: http://vincidev.de/vincidev/BungeeBan/raw/master/src/config.yml.
-
 **Step 1**
 
 First of all, you have to decide whether you want to use `MySQL` or `SQLite`. If you have a large server network (maybe even with multiple proxies), MySQL is the way to go. If you are not very familiar with MySQL and want to have an easy setup, SQLite is just as great.
@@ -42,4 +40,4 @@ As this should be very self explanatory, I will not go into this issue further. 
 
 **Step 5**
 
-Make sure you have setup the Permissions correctly. Learn about the permissions here: http://vincidev.de/vincidev/BungeeBan/wikis/permissions
+Make sure you have setup the Permissions correctly. Learn about the permissions here: https://github.com/vincidev/BungeeBan/wiki/Permissions
